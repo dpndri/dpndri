@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310" role="img" aria-label="Terminal: whoami dpndri, Informatics student, stack Go, JavaScript, Git, GitHub">
+<style>text{font:17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}.cmd{fill:#e6edf3}.out{fill:#8b949e}.p{fill:#3fb950}.t{fill:#8b949e;font-size:13px}</style>
+<rect x="0.5" y="0.5" width="799" height="309" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 40H799" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="400" y="25" text-anchor="middle" class="t">dpndri@github: ~</text>
+<clipPath id="c0"><rect x="28" y="60" height="26" width="0"><animate attributeName="width" values="20.4;30.6;40.8;51.0;61.2;71.4;81.6" calcMode="discrete" begin="0.40s" dur="0.48s" fill="freeze"/></rect></clipPath>
+<text x="28" y="78" class="cmd" textLength="81.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#c0)"><tspan class="p">$ </tspan>whoami</text>
+<clipPath id="c1"><rect x="28" y="88" height="26" width="0"><animate attributeName="width" values="0.0;61.2" calcMode="discrete" begin="1.23s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<text x="28" y="106" class="out" textLength="61.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#c1)">dpndri</text>
+<clipPath id="c2"><rect x="28" y="128" height="26" width="0"><animate attributeName="width" values="20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0" calcMode="discrete" begin="1.84s" dur="1.04s" fill="freeze"/></rect></clipPath>
+<text x="28" y="146" class="cmd" textLength="153.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#c2)"><tspan class="p">$ </tspan>cat about.txt</text>
+<clipPath id="c3"><rect x="28" y="156" height="26" width="0"><animate attributeName="width" values="0.0;193.8" calcMode="discrete" begin="3.23s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<text x="28" y="174" class="out" textLength="193.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#c3)">Informatics student</text>
+<clipPath id="c4"><rect x="28" y="196" height="26" width="0"><animate attributeName="width" values="20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2" calcMode="discrete" begin="3.84s" dur="0.72s" fill="freeze"/></rect></clipPath>
+<text x="28" y="214" class="cmd" textLength="112.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#c4)"><tspan class="p">$ </tspan>ls stack/</text>
+<clipPath id="c5"><rect x="28" y="224" height="26" width="0"><animate attributeName="width" values="0.0;275.4" calcMode="discrete" begin="4.91s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<text x="28" y="242" class="out" textLength="275.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#c5)">go  javascript  git  github</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="5.52s"/><text x="28" y="282" class="p">$</text><rect x="48.4" y="267" width="10" height="19" fill="#3fb950"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect></g>
+</svg>
